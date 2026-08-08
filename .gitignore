@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Model Artifacts (optional)
+# Uncomment if model is large and you don't want it in GitHub
+# Models/*.pkl
+# Models/*.joblib
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Azure
+.publishsettings
+
+# Secrets
+*.pem
+*.key
+*.crt
+
+# Coverage
+.coverage
+htmlcov/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Gradio
+gradio_cached_examples/
+
+# Local settings
+local.settings.json
