@@ -4,9 +4,7 @@
 
 ### VISIT HERE
 
-### OIDC Method : carpricepredictoroidc-epaqaeh3czd9bbeh.centralindia-01.azurewebsites.net
-
-### Publish Profile Method : carpricepredictor-bcd8bfctgdabg4dy.centralindia-01.azurewebsites.net
+### OIDC Method : https://carpricepredictor-oidc.azurewebsites.net
 
 
 #### If you want to explore source code refer my original repo : https://github.com/shantanu073/Car-Price-Prediction
