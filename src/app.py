@@ -186,7 +186,7 @@ with gr.Blocks(title="Car Price Prediction System") as demo:
             value="Price Distribution",
             label="Visualization Type"
         )
-
+        #updated visualization
         plot_output = gr.Plot(
             value=generate_plot("Price Distribution"),
             label="Visualization"
