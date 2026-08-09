@@ -188,14 +188,15 @@ with gr.Blocks(title="Car Price Prediction System") as demo:
         )
 
         plot_output = gr.Plot(
+            value=generate_plot("Price Distribution"),
             label="Visualization"
         )
-
         plot_choice.change(
             fn=generate_plot,
             inputs=plot_choice,
             outputs=plot_output
-        )
+        )   
+
 
     # ==================================================
     # TAB 3 - DATASET INSIGHTS
@@ -222,7 +223,7 @@ with gr.Blocks(title="Car Price Prediction System") as demo:
 
 if __name__ == "__main__":
     demo.launch(
-        server_name="0.0.0.0",
+        server_name="localhost",
         server_port=8000,
         share=False
     )
