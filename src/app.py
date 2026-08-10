@@ -1,5 +1,5 @@
 import gradio as gr
-
+import os
 from predict import predict_price
 
 from visualizations import (
@@ -221,9 +221,17 @@ with gr.Blocks(title="Car Price Prediction System") as demo:
         )
 
 
+
+
 if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 8000))
+    print("PORT =", os.environ.get("PORT"))
     demo.launch(
-        server_name="0.0.0.0",
-        server_port=8000,
-        share=False
+
+    server_name="0.0.0.0",
+
+    server_port=port,
+
+    share=False
+
     )
