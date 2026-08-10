@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 env:
-  AZURE_WEBAPP_NAME: CarPricePredictorOIDC
+  AZURE_WEBAPP_NAME: CarPricePredictor-OIDC
 
 jobs:
   deploy:
